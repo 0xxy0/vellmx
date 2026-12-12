@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# No admin or API paths to disallow yet, but be explicit:
+Disallow: /api/
+
+Sitemap: https://vellmx.com/sitemap.xml
